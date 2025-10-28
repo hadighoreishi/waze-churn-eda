@@ -1,0 +1,13 @@
+# Keep your course CSV private
+data/waze_dataset.csv
+data/waze_dataset_clean.csv
+
+# Jupyter/Python
+.ipynb_checkpoints/
+__pycache__/
+.venv
+.env
+
+# OS/editor
+.DS_Store
+.vscode/
